@@ -1,0 +1,18 @@
+colorScheme = "slate"
+defaultAppearance = "dark"
+autoSwitchAppearance = true
+enableSearch = false
+
+[header]
+  layout = "basic"
+
+[footer]
+  showMenu = false
+  showCopyright = false
+  showThemeAttribution = false
+  showAppearanceSwitcher = true
+  showScrollToTop = false
+
+[homepage]
+  layout = "profile"
+  showRecent = false

@@ -1,0 +1,8 @@
+baseURL = "https://info.tbui.net/"
+theme = "blowfish"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[outputs]
+  home = ["HTML"]
