@@ -1,0 +1,21 @@
+locale = "en"
+label = "English"
+weight = 1
+title = "Tony Bui"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  description = "DevOps, SRE, IT"
+
+# Links only. This repo is public: keep email, phone, location, employer and
+# resume details out of it.
+[params.author]
+  name = "Tony Bui"
+  headline = "DevOps &nbsp;&bull;&nbsp; SRE &nbsp;&bull;&nbsp; IT"
+  links = [
+    { linkedin = "https://www.linkedin.com/in/tonytungbui/" },
+    { github = "https://github.com/tonybui" },
+    { gitlab = "https://gitlab.com/dabubu" },
+  ]
