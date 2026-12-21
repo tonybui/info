@@ -1,0 +1,20 @@
+body { background-color: transparent !important; }
+html { background-color: #f8fafc; }
+html.dark { background-color: #0f172a; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: -25%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(35% 35% at 30% 35%, rgb(56 189 248 / 0.32), transparent 70%),
+    radial-gradient(35% 40% at 70% 40%, rgb(139 92 246 / 0.30), transparent 70%),
+    radial-gradient(40% 35% at 50% 70%, rgb(45 212 191 / 0.24), transparent 70%);
+  animation: aurora 24s ease-in-out infinite alternate;
+}
+@keyframes aurora {
+  from { transform: translate3d(-6%, -4%, 0) rotate(0deg); }
+  to { transform: translate3d(6%, 4%, 0) rotate(12deg); }
+}
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
