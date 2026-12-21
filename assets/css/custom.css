@@ -8,10 +8,10 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(35% 35% at 30% 35%, rgb(56 189 248 / 0.32), transparent 70%),
-    radial-gradient(35% 40% at 70% 40%, rgb(139 92 246 / 0.30), transparent 70%),
-    radial-gradient(40% 35% at 50% 70%, rgb(45 212 191 / 0.24), transparent 70%);
-  animation: aurora 24s ease-in-out infinite alternate;
+    radial-gradient(35% 35% at 30% 35%, rgb(56 189 248 / 0.45), transparent 70%),
+    radial-gradient(35% 40% at 70% 40%, rgb(139 92 246 / 0.42), transparent 70%),
+    radial-gradient(40% 35% at 50% 70%, rgb(45 212 191 / 0.34), transparent 70%);
+  animation: aurora 14s ease-in-out infinite alternate;
 }
 @keyframes aurora {
   from { transform: translate3d(-6%, -4%, 0) rotate(0deg); }
