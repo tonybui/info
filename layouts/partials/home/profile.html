@@ -9,3 +9,6 @@
   </header>
   <section class="prose dark:prose-invert w-full">{{ .Content }}</section>
 </article>
+{{ with resources.Get "js/name-repel.js" | minify | fingerprint "sha512" }}
+  <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}
