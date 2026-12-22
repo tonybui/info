@@ -1,0 +1,39 @@
+:root {
+  --aurora-base: #f7fafc;
+  --profile-muted: #334155;
+  --aurora-blue: rgb(104 184 232 / 0.5);
+  --aurora-copper: rgb(236 160 112 / 0.42);
+  --aurora-patina: rgb(136 196 148 / 0.48);
+}
+html.dark {
+  --aurora-base: #0c1522;
+  --profile-muted: #cbd5e1;
+  --aurora-blue: rgb(46 134 193 / 0.5);
+  --aurora-copper: rgb(198 110 58 / 0.42);
+  --aurora-patina: rgb(92 158 112 / 0.44);
+}
+html { background-color: var(--aurora-base); }
+body { background-color: transparent !important; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: -25%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(35% 35% at 30% 35%, var(--aurora-blue), transparent 70%),
+    radial-gradient(35% 40% at 70% 40%, var(--aurora-copper), transparent 70%),
+    radial-gradient(40% 35% at 50% 70%, var(--aurora-patina), transparent 70%);
+  animation: aurora 14s ease-in-out infinite alternate;
+}
+@keyframes aurora {
+  from { transform: translate3d(-6%, -4%, 0) rotate(0deg); }
+  to { transform: translate3d(6%, 4%, 0) rotate(12deg); }
+}
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+
+/* The theme's gray headline and icons are too faint over the aurora. */
+article > header h2,
+article > header h2 + div > div {
+  color: var(--profile-muted) !important;
+}
