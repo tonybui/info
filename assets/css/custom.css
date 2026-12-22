@@ -47,7 +47,8 @@ article > header h2 + div > div {
 }
 
 .tag { display: block; height: auto; margin: 0 auto; }
-.tag-name { width: min(34rem, 86vw); margin-bottom: 0.75rem; }
+.tag-name { width: min(34rem, 86vw); margin-bottom: 0.75rem; overflow: visible; }
+.tag-name > g > path { transform-box: fill-box; transform-origin: center; }
 .tag-title { width: min(22rem, 70vw); }
 
 .pf { max-width: 46rem !important; margin: 0 auto 4rem; color: var(--profile-muted); }
