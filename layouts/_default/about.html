@@ -1,0 +1,6 @@
+{{ define "main" }}
+<article class="pf prose dark:prose-invert">
+  <h1><span class="sr-only">{{ .Title }}</span>{{ partial "tag-svg.html" "about-me" }}</h1>
+  {{ .Content }}
+</article>
+{{ end }}
