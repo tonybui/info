@@ -91,5 +91,8 @@ article > header h2 + div > div {
   stroke-linejoin: round;
   stroke-linecap: round;
   opacity: 0.3;
+  overflow: visible;
 }
 .bay-map path { vector-effect: non-scaling-stroke; }
+/* Tall screens crop the sides, so slide the bay back to the middle. */
+@media (max-aspect-ratio: 1/1) { .bay-map { transform: translateX(-20vh); } }
