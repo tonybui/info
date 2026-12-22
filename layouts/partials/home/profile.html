@@ -1,5 +1,6 @@
 {{/* Overrides the theme's profile layout to draw the name as lettering. */}}
 <article class="h-full flex flex-col items-center justify-center text-center">
+  {{ partial "tag-svg.html" "bay-ripples" }}
   <header class="relative px-1 py-1 flex flex-col items-center mb-3">
     <h1><span class="sr-only">{{ .Site.Params.Author.name }}</span>{{ partial "tag-svg.html" "tony-bui" }}</h1>
     {{ with .Site.Params.Author.headline }}

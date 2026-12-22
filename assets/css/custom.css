@@ -77,3 +77,19 @@ article > header h2 + div > div {
   text-decoration: none;
 }
 .pf-more a:hover { background: var(--profile-muted); color: var(--aurora-base); }
+
+/* Bay Area shoreline behind the front page, from US Census county boundaries. */
+.bay-map {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--profile-muted);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.3;
+}
+.bay-map path { vector-effect: non-scaling-stroke; }
